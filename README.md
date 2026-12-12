@@ -27,13 +27,15 @@ These outcomes are from my professional experience, not benchmark claims for the
 
 ## Selected public engineering projects
 
-| Project | Engineering focus |
-| --- | --- |
-| [React micro-frontend architecture](https://github.com/mikeldevv/Zustand-MSAL-ModuleFederation-React) | Runtime federation, shared state and identity integration |
-| [Event Sourcing with .NET](https://github.com/mikeldevv/Event-sourced-todo-app) | Event persistence and read-model projections |
-| [Market data API](https://github.com/mikeldevv/PriceIndexing) | External API integration and automated workflows |
+| Project | Engineering focus | Current maturity |
+| --- | --- | --- |
+| [Distributed Payment Platform](https://github.com/mikeldevv/distributed-payment-platform) | Simulated payments, request idempotency and consistency design | API bootstrap; initial CI passed |
+| [.NET Developer Platform](https://github.com/mikeldevv/dotnet-developer-platform) | Reusable service templates and scaffolding automation | Template bootstrap; initial CI passed |
+| [.NET Performance Lab](https://github.com/mikeldevv/dotnet-performance-lab) | Controlled API lookup experiments and reproducible benchmark protocol | Experiment bootstrap; initial CI passed; benchmarks pending |
+| [React Micro-frontend Architecture](https://github.com/mikeldevv/Zustand-MSAL-ModuleFederation-React) | Runtime federation, shared identity and failure isolation | Reference implementation; runtime validation pending |
+| [Event Sourcing with .NET](https://github.com/mikeldevv/Event-sourced-todo-app) | Event persistence, read-model projections and recovery design | Reference implementation; reliability validation pending |
 
-These are reference projects under active improvement. Their documentation distinguishes implemented capabilities from planned work.
+These are reference projects, not production deployments. Each repository distinguishes implemented features from planned development and documents its architectural decisions and limitations.
 
 ## Engineering approach
 
